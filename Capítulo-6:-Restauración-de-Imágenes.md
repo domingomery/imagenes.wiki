@@ -1,0 +1,1 @@
+## 6. Restauración de Imágenes
