@@ -1,0 +1,1 @@
+## 5. Mejoramiento en el dominio de la frecuencia
